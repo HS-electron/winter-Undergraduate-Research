@@ -7,4 +7,4 @@ if [[ ! -x "$training_python" ]]; then
   printf '먼저 bash command/Linux/setup_training_linux.sh 를 실행하세요.\n' >&2
   exit 1
 fi
-exec "$training_python" -I -B -u "$project_dir/experiment_logging/evaluate_policy.py" "$@"
+exec "$training_python" -I -B -u "$project_dir/logging/evaluate_policy.py" "$@"

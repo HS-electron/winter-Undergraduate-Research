@@ -9,7 +9,7 @@ import subprocess
 from tempfile import mkdtemp
 
 PROJECT = Path(__file__).resolve().parents[1]
-DATA = PROJECT / "experiment_logging/data"
+DATA = PROJECT / "logging/data"
 
 
 def seed_value(value: str) -> int:

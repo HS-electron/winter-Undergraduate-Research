@@ -1,1 +1,4 @@
 /.training/
+
+# MuJoCo runtime diagnostics
+MUJOCO_LOG.TXT

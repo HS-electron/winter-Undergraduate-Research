@@ -38,8 +38,8 @@ def main() -> None:
     if Path(sys.prefix).resolve() != training_dir / "venv":
         parser.error("use command/Linux/train_linux.sh to select the project's Python environment")
 
-    sys.path.insert(0, str(project_dir))
-    from experiment_logging.records import export_scalars, file_info, git_commit, new_run, write_json
+    sys.path.insert(0, str(project_dir / "logging"))
+    from records import export_scalars, file_info, git_commit, new_run, write_json
 
     import torch
     from mjlab.scripts.train import TrainConfig, run_train
