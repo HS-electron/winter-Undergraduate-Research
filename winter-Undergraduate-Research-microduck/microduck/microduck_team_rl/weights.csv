@@ -1,0 +1,125 @@
+﻿링크,부품,무게(g),근거
+trunk_base,battery,110.0,부품 무게(모델 표기)
+trunk_base,trunk_shell_r,12.5,출력 무게 추정
+trunk_base,trunk_shell,14.5,출력 무게 추정
+trunk_base,trunk_base,1.75,출력 무게 추정
+trunk_base,battery_holder,12.8,출력 무게 추정
+trunk_base,pin_plate,0.7,출력 무게 추정
+trunk_base,banana_pins,2.0,부품 무게(모델 표기)
+trunk_base,xt30_pair,3.0,부품 무게(모델 표기)
+trunk_base,cable_battery,3.0,부품 무게(모델 표기)
+trunk_base,cable_switch,5.0,부품 무게(모델 표기)
+trunk_base,power_switch,5.0,부품 무게(모델 표기)
+trunk_base,servo_trunk_l,18.0,부품 무게(모델 표기)
+trunk_base,servo_trunk_r,18.0,부품 무게(모델 표기)
+trunk_base,ring_yaw_l,4.2,베어링 추정
+trunk_base,ring_yaw_r,4.2,베어링 추정
+trunk_base,imu_plate,1.94,출력 무게 추정
+trunk_base,imu,2.5,부품 무게(모델 표기)
+trunk_base,imu_plate_screws[0],0.3,부품 무게(모델 표기)
+trunk_base,imu_plate_screws[1],0.3,부품 무게(모델 표기)
+trunk_base,imu_screws[0],0.2,부품 무게(모델 표기)
+trunk_base,imu_screws[1],0.2,부품 무게(모델 표기)
+trunk_base,imu_screws[2],0.2,부품 무게(모델 표기)
+trunk_base,imu_screws[3],0.2,부품 무게(모델 표기)
+yaw2roll,hip_left,3.13,출력 무게 추정
+yaw2roll,servo_hip_l,18.0,부품 무게(모델 표기)
+yaw2roll,roll_plate_l,0.78,출력 무게 추정
+yaw2roll,ring_roll_l,4.2,베어링 추정
+hip_l,hip_roll_l,4.33,출력 무게 추정
+hip_l,ring_pitch_l,4.2,베어링 추정
+upper_leg_left,thigh_l,6.1,출력 무게 추정
+upper_leg_left,servo_pitch_l,18.0,부품 무게(모델 표기)
+upper_leg_left,servo_knee_l,18.0,부품 무게(모델 표기)
+upper_leg_left,ring_knee_l,4.2,베어링 추정
+leg_left,shin_l,3.3,출력 무게 추정
+leg_left,servo_ankle_l,18.0,부품 무게(모델 표기)
+ankle_left,foot_l,19.6,출력 무게 추정
+ankle_left,sole_l,7.39,출력 무게 추정
+ankle_left,ring_ankle_l,1.7,베어링 추정
+cable_guide,neck_frame,2.47,출력 무게 추정
+cable_guide,collar_front,1.37,출력 무게 추정
+cable_guide,servo_neck_low,18.0,부품 무게(모델 표기)
+cable_guide,servo_neck_up,18.0,부품 무게(모델 표기)
+cable_guide,bell,4.5,부품 무게(모델 표기)
+cable_guide,bell_ring,0.16,부품 무게(모델 표기)
+cable_guide,cable_neck,8.0,부품 무게(모델 표기)
+cable_guide,collar_screws_bl[0],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_bl[1],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_br[0],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_br[1],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_fl[0],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_fl[1],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_fr[0],0.25,부품 무게(모델 표기)
+cable_guide,collar_screws_fr[1],0.25,부품 무게(모델 표기)
+neck_pitch,neck,4.18,출력 무게 추정
+neck_pitch,ring_yaw_head,4.2,베어링 추정
+yaw_bearing_surface,roll_frame,5.13,출력 무게 추정
+yaw_bearing_surface,servo_yaw,18.0,부품 무게(모델 표기)
+yaw_bearing_surface,ring_head_front,4.2,베어링 추정
+yaw_bearing_surface,ring_head_back,4.2,베어링 추정
+bottom_head_shell,bottom_shell,29.1,출력 무게 추정
+bottom_head_shell,tray,14.0,출력 무게 추정
+bottom_head_shell,zero,12.0,부품 무게(모델 표기)
+bottom_head_shell,openrb,25.0,부품 무게(모델 표기)
+bottom_head_shell,amp,3.0,부품 무게(모델 표기)
+bottom_head_shell,speaker,12.0,부품 무게(모델 표기)
+bottom_head_shell,mic,1.0,부품 무게(모델 표기)
+bottom_head_shell,tof,2.0,부품 무게(모델 표기)
+bottom_head_shell,pin_socket,4.0,부품 무게(모델 표기)
+bottom_head_shell,tof_screws,0.2,부품 무게(모델 표기)
+bottom_head_shell,camera,13.0,부품 무게(모델 표기)
+bottom_head_shell,camera_screws[0],0.25,부품 무게(모델 표기)
+bottom_head_shell,camera_screws[1],0.25,부품 무게(모델 표기)
+bottom_head_shell,camera_screws[2],0.25,부품 무게(모델 표기)
+bottom_head_shell,camera_screws[3],0.25,부품 무게(모델 표기)
+bottom_head_shell,board_spacers[0],0.05,출력 무게 추정
+bottom_head_shell,board_spacers[1],0.05,출력 무게 추정
+bottom_head_shell,board_spacers[2],0.05,출력 무게 추정
+bottom_head_shell,board_screws[0],0.3,부품 무게(모델 표기)
+bottom_head_shell,board_screws[1],0.3,부품 무게(모델 표기)
+bottom_head_shell,board_screws[2],0.3,부품 무게(모델 표기)
+bottom_head_shell,amp_screws[0],0.25,부품 무게(모델 표기)
+bottom_head_shell,amp_screws[1],0.25,부품 무게(모델 표기)
+bottom_head_shell,tray_screws[0],0.4,부품 무게(모델 표기)
+bottom_head_shell,tray_screws[1],0.4,부품 무게(모델 표기)
+bottom_head_shell,tray_screws[2],0.4,부품 무게(모델 표기)
+bottom_head_shell,zero_screws[0],0.44,부품 무게(모델 표기)
+bottom_head_shell,zero_screws[1],0.44,부품 무게(모델 표기)
+bottom_head_shell,zero_screws[2],0.44,부품 무게(모델 표기)
+bottom_head_shell,zero_screws[3],0.44,부품 무게(모델 표기)
+bottom_head_shell,top_shell,48.0,출력 무게 추정
+bottom_head_shell,face,7.04,출력 무게 추정
+bottom_head_shell,eye,3.14,출력 무게 추정
+bottom_head_shell,motor_support,9.17,출력 무게 추정
+bottom_head_shell,servo_jaw,18.0,부품 무게(모델 표기)
+bottom_head_shell,servo_roll,18.0,부품 무게(모델 표기)
+bottom_head_shell,soft_mouth_top,3.06,출력 무게 추정
+bottom_head_shell,ring_jaw,1.7,베어링 추정
+bottom_head_shell,cable_qt_head,2.0,부품 무게(모델 표기)
+bottom_head_shell,cable_2s_head,3.0,부품 무게(모델 표기)
+bottom_head_shell,cable_power_head,4.0,부품 무게(모델 표기)
+bottom_head_shell,cable_camera,1.0,부품 무게(모델 표기)
+bottom_head_shell,cable_tof,2.0,부품 무게(모델 표기)
+bottom_head_shell,cable_mic,2.0,부품 무게(모델 표기)
+bottom_head_shell,cable_amp,3.0,부품 무게(모델 표기)
+bottom_head_shell,cable_amp_power,2.0,부품 무게(모델 표기)
+bottom_head_shell,cable_speaker,2.0,부품 무게(모델 표기)
+bottom_head_shell,buck,9.0,부품 무게(모델 표기)
+jaw,jaw,9.94,출력 무게 추정
+jaw,jaw_soft,9.17,출력 무게 추정
+yaw2roll_2,hip_right,3.13,출력 무게 추정
+yaw2roll_2,servo_hip_r,18.0,부품 무게(모델 표기)
+yaw2roll_2,roll_plate_r,0.78,출력 무게 추정
+yaw2roll_2,ring_roll_r,4.2,베어링 추정
+hip_l_2,hip_roll_r,4.33,출력 무게 추정
+hip_l_2,ring_pitch_r,4.2,베어링 추정
+upper_leg_right,thigh_r,6.1,출력 무게 추정
+upper_leg_right,servo_pitch_r,18.0,부품 무게(모델 표기)
+upper_leg_right,servo_knee_r,18.0,부품 무게(모델 표기)
+upper_leg_right,ring_knee_r,4.2,베어링 추정
+leg_right,shin_r,3.3,출력 무게 추정
+leg_right,servo_ankle_r,18.0,부품 무게(모델 표기)
+ankle_right,foot_r,19.9,출력 무게 추정
+ankle_right,sole_r,7.39,출력 무게 추정
+ankle_right,ring_ankle_r,1.7,베어링 추정
