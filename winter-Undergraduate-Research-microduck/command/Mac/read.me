@@ -3,17 +3,17 @@
 !!! 윈도우에서는 명령어가 다르기 때문에 사용할 수 없음!!!
 
 <강화학습 실행>
-scripts/train_cpu.sh :	CPU(--gpu-ids None)로 강화학습을 실행해 체크포인트를 생성하는 과정의 명령어 모음집
+command/Mac/train_cpu.sh :	CPU(--gpu-ids None)로 강화학습을 실행해 체크포인트를 생성하는 과정의 명령어 모음집
 [병렬 환경 4개, 총 200 iteration, 50 iteration마다 저장, 오프라인 로그(WANDB_MODE=offline)]
 
 <모델 변환>	
-scripts/export_onnx.sh : 학습으로 나온 체크포인트 파일을 추론용 .onnx 파일로 변환하는 스크립트
+command/Mac/export_onnx.sh : 학습으로 나온 체크포인트 파일을 추론용 .onnx 파일로 변환하는 스크립트
 [입력 2개 필요: 체크포인트 경로($1), 저장할 .onnx 경로($2) / scripts/export.py 호출]
 
 <시뮬레이션 실행> (단일 검증·기록)	
-scripts/run_trained_policy.sh :	실행할 때 고른 .onnx 파일 1개를 --walking에 적용해 시뮬레이션하고 결과를 CSV로 남기는 테스트 버튼	
+command/Mac/run_trained_policy.sh :	실행할 때 고른 .onnx 파일 1개를 --walking에 적용해 시뮬레이션하고 결과를 CSV로 남기는 테스트 버튼	
 [입력: 모델 경로($1), CSV 경로($2), 전진 속도($3, 생략 시 0.2) / --sitstand 미전달]
 
 <시뮬레이션 실행> (고정 조합)	
-scripts/run_duck.sh	스크립트 안에 고정으로 적힌 .onnx 파일 2개를 한 번에 묶어 바로 시뮬레이션하는 실행 
+command/Mac/run_duck.sh	스크립트 안에 고정으로 적힌 .onnx 파일 2개를 한 번에 묶어 바로 시뮬레이션하는 실행 
 [policies/velstand.onnx + policies/alpha_sitstand.onnx] 고정(CSV 저장 없음, zsh·고정 경로)
